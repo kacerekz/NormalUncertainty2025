@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workspaces\\Visual Studio\\.compression\\SpanCompression\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{41CD1627-87DA-481E-8566-3BE98898CAE6}|SpanCompression\\SpanCompression.csproj|d:\\workspaces\\visual studio\\.compression\\spancompression\\spancompression\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41CD1627-87DA-481E-8566-3BE98898CAE6}|SpanCompression\\SpanCompression.csproj|solutionrelative:spancompression\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41CD1627-87DA-481E-8566-3BE98898CAE6}|SpanCompression\\SpanCompression.csproj|d:\\workspaces\\visual studio\\.compression\\spancompression\\spancompression\\metrics\\expectedadvantage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41CD1627-87DA-481E-8566-3BE98898CAE6}|SpanCompression\\SpanCompression.csproj|solutionrelative:spancompression\\metrics\\expectedadvantage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 312,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExpectedAdvantage.cs",
+              "DocumentMoniker": "D:\\Workspaces\\Visual Studio\\.compression\\SpanCompression\\SpanCompression\\Metrics\\ExpectedAdvantage.cs",
+              "RelativeDocumentMoniker": "SpanCompression\\Metrics\\ExpectedAdvantage.cs",
+              "ToolTip": "D:\\Workspaces\\Visual Studio\\.compression\\SpanCompression\\SpanCompression\\Metrics\\ExpectedAdvantage.cs",
+              "RelativeToolTip": "SpanCompression\\Metrics\\ExpectedAdvantage.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T02:03:50.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Workspaces\\Visual Studio\\.compression\\SpanCompression\\SpanCompression\\Program.cs",
+              "RelativeDocumentMoniker": "SpanCompression\\Program.cs",
+              "ToolTip": "D:\\Workspaces\\Visual Studio\\.compression\\SpanCompression\\SpanCompression\\Program.cs",
+              "RelativeToolTip": "SpanCompression\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T01:52:02.76Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
